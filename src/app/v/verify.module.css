@@ -1,0 +1,55 @@
+/* src/app/v/verify.module.css */
+
+.main {
+  padding: clamp(28px, 5vw, 56px) 0 24px;
+}
+
+.stack {
+  display: grid;
+  gap: clamp(14px, 2vw, 20px);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.viewing {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+
+.notFound {
+  text-align: center;
+  padding: clamp(44px, 8vw, 72px) clamp(20px, 4vw, 40px);
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.notFoundTitle {
+  font-size: clamp(24px, 4vw, 34px);
+  line-height: 1.12;
+  margin: 0 0 10px;
+}
+
+.notFoundText {
+  color: var(--muted);
+  margin: 0 auto 24px;
+  max-width: 460px;
+}
+
+.homeLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  color: var(--ink);
+  background: var(--surface-quiet);
+  font-weight: 600;
+}
+
+.homeLink:hover {
+  border-color: var(--border-strong);
+  background: var(--surface);
+  text-decoration: none;
+}

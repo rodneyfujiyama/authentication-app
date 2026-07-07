@@ -1,0 +1,60 @@
+.intro {
+  color: var(--muted);
+  margin: 0 0 22px;
+  max-width: 680px;
+}
+
+.tableCard {
+  padding: 0;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 15px 18px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.table th {
+  background: var(--surface-soft);
+  color: var(--muted-strong);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.table td {
+  border-top: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.viewLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--green-strong);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.viewLink:hover {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+@media (max-width: 760px) {
+  .table th,
+  .table td {
+    padding: 13px 14px;
+  }
+}

@@ -1,0 +1,67 @@
+/* src/components/UniqueIdCard.module.css */
+
+.wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.left {
+  min-width: 0;
+}
+
+.eyebrow {
+  margin-bottom: 0;
+}
+
+.id {
+  font-size: clamp(20px, 4vw, 26px);
+  font-weight: 600;
+  letter-spacing: 0;
+  margin: 5px 0 0;
+  word-break: break-all;
+}
+
+.button {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 1px solid var(--green-strong);
+  background: var(--green-strong);
+  color: var(--surface);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  min-width: 112px;
+  min-height: 42px;
+  transition: background 140ms ease, border-color 140ms ease,
+    transform 140ms ease;
+}
+
+.button:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  transform: translateY(-1px);
+}
+
+.copied {
+  background: var(--green);
+  border-color: var(--green);
+}
+
+@media (max-width: 520px) {
+  .wrap {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .button {
+    width: 100%;
+  }
+}

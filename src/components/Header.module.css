@@ -1,0 +1,92 @@
+/* src/components/Header.module.css */
+
+.header {
+  background: rgba(255, 254, 250, 0.86);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(18px);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 68px;
+  gap: 24px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.brand:hover {
+  text-decoration: none;
+}
+
+.mark {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  background: var(--green-strong);
+  color: var(--surface);
+  box-shadow: inset 0 0 0 1px rgba(255, 254, 250, 0.18);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.navLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  border-radius: var(--radius-sm);
+  padding: 9px 11px;
+  transition: background 140ms ease, color 140ms ease;
+}
+
+.navLink:hover {
+  background: var(--surface-soft);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+@media (max-width: 520px) {
+  .inner {
+    min-height: 64px;
+    gap: 14px;
+  }
+
+  .brand {
+    font-size: 16px;
+  }
+
+  .mark {
+    width: 30px;
+    height: 30px;
+  }
+
+  .navLink {
+    padding: 8px;
+  }
+
+  .navLink svg {
+    width: 16px;
+    height: 16px;
+  }
+}

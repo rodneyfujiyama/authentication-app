@@ -1,0 +1,48 @@
+/* src/components/ProvenanceRecord.module.css */
+
+.section {
+  margin: 0;
+}
+
+.description {
+  color: var(--muted);
+  margin: 0 0 22px;
+  max-width: 720px;
+}
+
+.rows {
+  display: grid;
+  gap: 0;
+  border-top: 1px solid var(--border);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: minmax(170px, 0.45fr) 1fr;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 14px;
+  min-width: 0;
+}
+
+.value {
+  font-weight: 500;
+  word-break: break-word;
+  color: var(--ink);
+}
+
+@media (max-width: 560px) {
+  .row {
+    grid-template-columns: 1fr;
+    gap: 5px;
+    padding: 13px 0;
+  }
+}

@@ -1,0 +1,91 @@
+/* src/components/ItemHero.module.css */
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(180px, 230px) 1fr;
+  gap: clamp(20px, 4vw, 34px);
+  align-items: center;
+}
+
+.imagePlaceholder {
+  aspect-ratio: 1 / 1;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  display: grid;
+  gap: 10px;
+  place-items: center;
+  align-content: center;
+  text-align: center;
+  color: var(--green-strong);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.35;
+  padding: 12px;
+  overflow: hidden;
+}
+
+.withPhoto {
+  padding: 0;
+  background: var(--ink);
+}
+
+.photo {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.details {
+  min-width: 0;
+}
+
+.name {
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.08;
+  margin: 0 0 8px;
+}
+
+.org {
+  color: var(--muted);
+  margin: 0 0 20px;
+  font-size: 16px;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--surface-quiet);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 8px 10px;
+  font-size: 14px;
+  color: var(--ink);
+  min-height: 36px;
+}
+
+.chipLabel {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media (max-width: 560px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .imagePlaceholder {
+    max-width: 220px;
+    width: 100%;
+  }
+}

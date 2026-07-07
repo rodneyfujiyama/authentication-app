@@ -1,0 +1,30 @@
+/* src/components/Footer.module.css */
+
+.footer {
+  border-top: 1px solid var(--border);
+  margin-top: clamp(36px, 6vw, 72px);
+  padding: 28px 0 34px;
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+@media (max-width: 560px) {
+  .inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

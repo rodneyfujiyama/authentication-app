@@ -1,0 +1,115 @@
+/* src/app/globals.css
+ *
+ * Global styles + design tokens. Component-specific styles live in each
+ * component's own .module.css file. This keeps global CSS small.
+ */
+
+:root {
+  /* Color tokens ------------------------------------------------------- */
+  --bg: #f6f7f3;
+  --surface: #fffefa;
+  --surface-soft: #eff2eb;
+  --surface-quiet: #f9faf6;
+  --ink: #171915;
+  --muted: #697167;
+  --muted-strong: #41493f;
+  --border: #dcdfd5;
+  --border-strong: #c8cec0;
+
+  --green: #4c6253;
+  --green-strong: #2f4338;
+  --green-tint: #e9eee6;
+  --green-ink: #26372d;
+  --danger: #8e4338;
+  --danger-tint: #f4e9e6;
+
+  /* Shape + depth ----------------------------------------------------- */
+  --radius: 8px;
+  --radius-sm: 6px;
+  --shadow: 0 1px 2px rgba(25, 28, 22, 0.04),
+    0 16px 40px rgba(25, 28, 22, 0.06);
+
+  /* Type -------------------------------------------------------------- */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+    "Liberation Mono", monospace;
+
+  /* Layout ------------------------------------------------------------ */
+  --container: 1100px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--green-strong);
+  text-decoration: none;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* A centered page container reused across pages. */
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 clamp(18px, 4vw, 40px);
+}
+
+/* Shared card look used by most sections. */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: clamp(20px, 3vw, 28px);
+}
+
+/* A small uppercase label used above sections. */
+.eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 12px;
+}
+
+/* Monospace treatment for codes / IDs — the "official document" touch. */
+.mono {
+  font-family: var(--font-mono);
+  font-size: 0.95em;
+}
+
+/* Accessibility: keep focus visible for keyboard users. */
+:focus-visible {
+  outline: 2px solid var(--green-strong);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
